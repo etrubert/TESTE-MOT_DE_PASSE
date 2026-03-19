@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./page.module.css";
+import PasswordRevealer from "./PasswordRevealer";
 
 export default function Home() {
   return (
@@ -34,6 +35,9 @@ export default function Home() {
             </a>{" "}
             center.
           </p>
+        </div>
+        <div className={styles.passwordBlock}>
+          <PasswordRevealer />
         </div>
         <div className={styles.ctas}>
           <a

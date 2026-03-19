@@ -38,6 +38,55 @@
   gap: 24px;
 }
 
+.passwordBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  max-width: 440px;
+  margin-top: 24px;
+}
+
+.revealButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+  padding: 0 18px;
+  border-radius: 128px;
+  border: 1px solid var(--button-secondary-border);
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--text-primary);
+  color: var(--background);
+  transition: 0.2s;
+}
+
+.revealButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.revealButton:hover:not(:disabled) {
+  background: var(--button-primary-hover);
+}
+
+.result {
+  word-break: break-word;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--button-secondary-border);
+  background: var(--button-secondary-hover);
+  font-family: var(--font-geist-mono);
+  font-size: 14px;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 500;
+}
+
 .intro h1 {
   max-width: 320px;
   font-size: 40px;
